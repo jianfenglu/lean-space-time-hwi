@@ -1,0 +1,22 @@
+{
+  "patches": [
+    {
+      "path": "MathlibExt/MeasureTheory/OptimalTransport/Wasserstein.lean",
+      "upstream_sha256": "29c42e324a94c51a0f08e5c1c08af30ba3c1287176a904a5f46a61aa8c4ab65b",
+      "local_sha256": "d90451cbb0ab20bceabb6786df047a8a44e8d6f66f76e41ccf05c70302abef5a",
+      "old": "enorm_eq_self",
+      "new": "eNorm_eq_self",
+      "occurrences": 1,
+      "reason": "Replace the deprecated theorem alias with its current name; theorem statement and proof content are unchanged."
+    },
+    {
+      "path": "MathlibExt/Analysis/ODE/MaximalSolution.lean",
+      "upstream_sha256": "dc70dc859e0b3b6cf87ffe9ae0342733c23b431e7112ff6e1c6cc87632e8f290",
+      "local_sha256": "fe48475d5cbcdc5acfcdfe74d7965c60174dcddb0295eeb4eedcb8e32b1bb0fa",
+      "old": "lipschitzOnWith_of_nnnorm_hasDerivWithin_le",
+      "new": "lipschitzOnWith_of_nnNorm_hasDerivWithin_le",
+      "occurrences": 1,
+      "reason": "Replace the deprecated theorem alias with its current name; theorem statement and proof structure are unchanged."
+    }
+  ]
+}

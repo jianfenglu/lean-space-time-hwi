@@ -1,0 +1,289 @@
+{
+  "repository": "https://github.com/facebookresearch/atlas-lean",
+  "commit": "b9bdf93605d2e160502a74e19ff7c196a77133bf",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "review": "static source only; no Lean compiler, kernel replay, or axiom probe run",
+  "roots": [
+    "MathlibExt.MeasureTheory.OptimalTransport.Brenier",
+    "MathlibExt.MeasureTheory.OptimalTransport.WassersteinConvergence",
+    "MathlibExt.Probability.FunctionalInequalities.OttoVillani",
+    "MathlibExt.InformationTheory.VectorGaussianKL",
+    "MathlibExt.Analysis.Calculus.LineHessian",
+    "MathlibExt.Analysis.ODE.MaximalSolution",
+    "MathlibExt.Analysis.ODE.SmoothDependence"
+  ],
+  "file_count": 17,
+  "line_count": 7422,
+  "files": [
+    {
+      "module": "MathlibExt.Analysis.Calculus.LineHessian",
+      "path": "MathlibExt/Analysis/Calculus/LineHessian.lean",
+      "sha256": "79cf5858cedf6b4415685a666a22d4cc6f3c50730973f6ef4ad8da8d3cf5010b",
+      "lines": 125,
+      "imports": [
+        "Mathlib.Analysis.Calculus.ContDiff.Basic",
+        "Mathlib.Basic.Real.Basic",
+        "Mathlib.Analysis.Calculus.ContDiff.Comp",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Comp",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Basic",
+        "Mathlib.Analysis.Normed.Operator.BoundedLinearMaps",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Analysis.ODE.MaximalSolution",
+      "path": "MathlibExt/Analysis/ODE/MaximalSolution.lean",
+      "sha256": "dc70dc859e0b3b6cf87ffe9ae0342733c23b431e7112ff6e1c6cc87632e8f290",
+      "lines": 761,
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Basic",
+        "Mathlib.Topology.MetricSpace.Lipschitz",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Analysis.ODE.Basic",
+        "Mathlib.Analysis.ODE.ExistUnique",
+        "Mathlib.Analysis.ODE.Gronwall",
+        "Mathlib.Analysis.SpecificLimits.Basic",
+        "Mathlib.Data.Set.Piecewise",
+        "Mathlib.Topology.Sequences"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Analysis.ODE.SmoothDependence",
+      "path": "MathlibExt/Analysis/ODE/SmoothDependence.lean",
+      "sha256": "678674d1ceccd0624590ea73d3e1bd0cb26c13dc42d9b9ac46ec397cb6a34ae5",
+      "lines": 434,
+      "imports": [
+        "MathlibExt.Analysis.ODE.VariationalEquation",
+        "Mathlib.Analysis.Calculus.Deriv.Prod",
+        "Mathlib.Analysis.Calculus.FDeriv.Partial",
+        "Mathlib.Analysis.ODE.Gronwall"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Analysis.ODE.TubeBootstrap",
+      "path": "MathlibExt/Analysis/ODE/TubeBootstrap.lean",
+      "sha256": "e047fc6405b40ff2efa03c30d092df911725129038929938a4dba27aa143cd77",
+      "lines": 137,
+      "imports": [
+        "Mathlib.Analysis.ODE.Gronwall",
+        "Mathlib.Analysis.Normed.Group.Basic",
+        "Mathlib.Topology.Order.Basic",
+        "Mathlib.Tactic.Ring"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Analysis.ODE.VariationalEquation",
+      "path": "MathlibExt/Analysis/ODE/VariationalEquation.lean",
+      "sha256": "52295fb22a77dc47b95e8547762f261f77ccc2ee423fcb7a75f245f2868552cc",
+      "lines": 655,
+      "imports": [
+        "Mathlib.Analysis.Calculus.ContDiff.Defs",
+        "Mathlib.Analysis.ODE.Basic",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Integrals.Basic",
+        "MathlibExt.Analysis.ODE.TubeBootstrap"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.InformationTheory.DonskerVaradhan",
+      "path": "MathlibExt/InformationTheory/DonskerVaradhan.lean",
+      "sha256": "c69788d5236348ad571bcb86f3fad9a84d1bf2c0390f11bdb6a16beab88d2534",
+      "lines": 168,
+      "imports": [
+        "Mathlib.InformationTheory.KullbackLeibler.Basic",
+        "Mathlib.MeasureTheory.Measure.LogLikelihoodRatio",
+        "Mathlib.MeasureTheory.Measure.Tilted"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.InformationTheory.VectorGaussianKL",
+      "path": "MathlibExt/InformationTheory/VectorGaussianKL.lean",
+      "sha256": "8200dea966ff82b852877b332952fbf19d89c0c73d0b19eda7610c2503ce183c",
+      "lines": 455,
+      "imports": [
+        "MathlibExt.Probability.Distributions.GaussianDensity",
+        "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+        "Mathlib.Probability.Distributions.Gaussian.Fernique",
+        "Mathlib.InformationTheory.KullbackLeibler.Basic",
+        "Mathlib.LinearAlgebra.Matrix.PosDef",
+        "Mathlib.LinearAlgebra.Matrix.Trace"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.MeasureTheory.OptimalTransport.Brenier",
+      "path": "MathlibExt/MeasureTheory/OptimalTransport/Brenier.lean",
+      "sha256": "98b190a58c524c8a9b3a846b0debded9d93d875b3a416757c81d30cdb3131d65",
+      "lines": 430,
+      "imports": [
+        "MathlibExt.MeasureTheory.OptimalTransport.Wasserstein",
+        "Mathlib.Analysis.Calculus.Gradient.Basic",
+        "Mathlib.Analysis.Convex.Function",
+        "Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace",
+        "MathlibExt.MeasureTheory.OptimalTransport.Existence",
+        "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+        "Mathlib.Analysis.Calculus.Rademacher",
+        "Mathlib.Analysis.Convex.Continuous",
+        "Mathlib.Analysis.Convex.Measure",
+        "Mathlib.Logic.Equiv.Fin.Rotate",
+        "Mathlib.MeasureTheory.Constructions.Pi",
+        "Mathlib.MeasureTheory.Measure.Support"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.MeasureTheory.OptimalTransport.Existence",
+      "path": "MathlibExt/MeasureTheory/OptimalTransport/Existence.lean",
+      "sha256": "5752edf89f140f63ca943e260a921623e5299a911884f0ad484ea510344c19c4",
+      "lines": 178,
+      "imports": [
+        "MathlibExt.MeasureTheory.OptimalTransport.Wasserstein",
+        "Mathlib.MeasureTheory.Measure.Prokhorov",
+        "Mathlib.MeasureTheory.Measure.Portmanteau",
+        "Mathlib.MeasureTheory.Measure.LevyProkhorovMetric",
+        "Mathlib.Topology.Semicontinuity.Basic",
+        "Mathlib.Topology.Instances.ENNReal.Lemmas"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.MeasureTheory.OptimalTransport.Kantorovich",
+      "path": "MathlibExt/MeasureTheory/OptimalTransport/Kantorovich.lean",
+      "sha256": "541214c1edae3c1ba179f80944040e1453dd035c82d3c98935b3ba825bb5500b",
+      "lines": 1121,
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+        "Mathlib.Algebra.Order.Module.PositiveLinearMap",
+        "Mathlib.Algebra.Order.Star.Real",
+        "Mathlib.Analysis.Convex.Basic",
+        "Mathlib.Analysis.LocallyConvex.Separation",
+        "Mathlib.LinearAlgebra.Prod",
+        "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+        "Mathlib.MeasureTheory.Integral.RieszMarkovKakutani.Real",
+        "Mathlib.MeasureTheory.Measure.FiniteMeasureProd",
+        "Mathlib.MeasureTheory.Measure.Regular",
+        "Mathlib.MeasureTheory.Measure.RegularityCompacts",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Algebra.MulAction",
+        "Mathlib.Topology.ContinuousMap.Bounded.Basic",
+        "Mathlib.Topology.ContinuousMap.Bounded.Normed",
+        "Mathlib.Topology.ContinuousMap.CompactlySupported",
+        "Mathlib.Topology.Order.Compact"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.MeasureTheory.OptimalTransport.Wasserstein",
+      "path": "MathlibExt/MeasureTheory/OptimalTransport/Wasserstein.lean",
+      "sha256": "29c42e324a94c51a0f08e5c1c08af30ba3c1287176a904a5f46a61aa8c4ab65b",
+      "lines": 407,
+      "imports": [
+        "MathlibExt.MeasureTheory.OptimalTransport.Kantorovich",
+        "Mathlib.Probability.Kernel.Disintegration.StandardBorel",
+        "Mathlib.MeasureTheory.Integral.MeanInequalities",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp",
+        "Mathlib.MeasureTheory.Measure.HasOuterApproxClosed",
+        "Mathlib.Topology.MetricSpace.ThickenedIndicator",
+        "Mathlib.MeasureTheory.Measure.FiniteMeasureProd"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.MeasureTheory.OptimalTransport.WassersteinConvergence",
+      "path": "MathlibExt/MeasureTheory/OptimalTransport/WassersteinConvergence.lean",
+      "sha256": "786b95b97e858b8674e5807b2f4f1c03b291fac0f363ece51303791047647774",
+      "lines": 314,
+      "imports": [
+        "MathlibExt.MeasureTheory.OptimalTransport.Wasserstein",
+        "Mathlib.MeasureTheory.Measure.Portmanteau",
+        "Mathlib.MeasureTheory.Integral.Lebesgue.DominatedConvergence",
+        "Mathlib.MeasureTheory.Measure.DiracProba",
+        "MathlibExt.Probability.SkorokhodRepresentation"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Probability.Distributions.GaussianDensity",
+      "path": "MathlibExt/Probability/Distributions/GaussianDensity.lean",
+      "sha256": "eba3d64930b146c95946f37d9a821de50fb86423cefbb0a12c68f23a61e89d20",
+      "lines": 254,
+      "imports": [
+        "Mathlib.Probability.Distributions.Gaussian.Multivariate",
+        "Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Probability.FunctionalInequalities.LogSobolevTalagrand",
+      "path": "MathlibExt/Probability/FunctionalInequalities/LogSobolevTalagrand.lean",
+      "sha256": "db52540ccca305192d84b5fffe65786a9e57e87e50667cc2ccc6c94721ac2eee",
+      "lines": 164,
+      "imports": [
+        "MathlibExt.MeasureTheory.OptimalTransport.Wasserstein",
+        "Mathlib.InformationTheory.KullbackLeibler.Basic",
+        "Mathlib.Topology.MetricSpace.Lipschitz",
+        "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+        "Mathlib.MeasureTheory.Measure.Dirac.Basic"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Probability.FunctionalInequalities.OttoVillani",
+      "path": "MathlibExt/Probability/FunctionalInequalities/OttoVillani.lean",
+      "sha256": "035ec6162130ea40559e9c113dbc016eaa530a0458902a8013e65d9c2e48da62",
+      "lines": 1032,
+      "imports": [
+        "MathlibExt.Probability.FunctionalInequalities.LogSobolevTalagrand",
+        "MathlibExt.MeasureTheory.OptimalTransport.Existence",
+        "MathlibExt.InformationTheory.DonskerVaradhan",
+        "Mathlib.Probability.Moments.MGFAnalytic",
+        "Mathlib.MeasureTheory.Integral.DominatedConvergence"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Probability.Quantile",
+      "path": "MathlibExt/Probability/Quantile.lean",
+      "sha256": "6357f22a0ab21f08ca02cf83f983e813ccb6150d8630d032b1fe2ee6d6da870d",
+      "lines": 220,
+      "imports": [
+        "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+        "Mathlib.MeasureTheory.Measure.ProbabilityMeasure",
+        "Mathlib.Probability.CDF",
+        "Mathlib.Tactic.Ring"
+      ],
+      "trust_hits": []
+    },
+    {
+      "module": "MathlibExt.Probability.SkorokhodRepresentation",
+      "path": "MathlibExt/Probability/SkorokhodRepresentation.lean",
+      "sha256": "b46a0f68b7ad502957530c508c07a6a44920f86f0f545190df5fa796fd291b96",
+      "lines": 567,
+      "imports": [
+        "MathlibExt.Probability.Quantile",
+        "Mathlib.Algebra.Order.Ring.Star",
+        "Mathlib.Algebra.Order.Star.Real",
+        "Mathlib.Analysis.LocallyConvex.AbsConvexOpen",
+        "Mathlib.MeasureTheory.Measure.Portmanteau",
+        "Mathlib.Probability.CDF",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Topology.Algebra.Module.Cardinality",
+        "Mathlib.Topology.UniformSpace.Uniformizable"
+      ],
+      "trust_hits": []
+    }
+  ],
+  "license_sha256": "fc78801eadec58b04e0d5cabe735eb6808e23f47b0cb92b89b55792019b54131"
+}

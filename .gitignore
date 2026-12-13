@@ -1,0 +1,10 @@
+.lake/
+.agents/skills/
+.claude/skills/
+__pycache__/
+*.pyc
+sources/*.pdf
+sources/*.source
+sources/*.txt
+.scratch/
+/tools/LeanAutoformalizationSkills/

@@ -1,0 +1,32 @@
+{
+  "paper": {
+    "arxiv_id": "2611.04831",
+    "version": 2,
+    "title": "Space-Time HWI Inequalities and the Wasserstein Current for Kinetic Equations",
+    "authors": [
+      "Bowen Li",
+      "Jianfeng Lu"
+    ],
+    "version_date": "2026-12-06",
+    "retrieved_date": "2026-12-11",
+    "pages": 39,
+    "pdf_url": "https://arxiv.org/pdf/2611.04831v2",
+    "pdf_sha256": "9f285e674542be233627503877bb7d752f045fc6dae2178c6afb7582fd3dc6cc",
+    "source_url": "https://arxiv.org/src/2611.04831v2",
+    "archive_sha256": "02fec1d93a85bb1965c86ede8ccd6a9c9f61d2452b3825c96f3a54d1bc6fc347",
+    "tex_path": "arXiv source archive (not bundled)",
+    "tex_sha256": "228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e"
+  },
+  "skills": {
+    "repository": "https://github.com/scottnarmstrong/LeanAutoformalizationSkills",
+    "commit": "ad66167fc8997111c3e227a50bdbca622ce69d20",
+    "path": "tools/LeanAutoformalizationSkills",
+    "attribution": "LeanAutoformalizationSkills by Scott Armstrong, licensed under CC BY 4.0; third-party portions retain their original terms."
+  },
+  "mathlib": {
+    "repository": "https://github.com/leanprover-community/mathlib4",
+    "release": "v4.36.0",
+    "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "lean_toolchain": "leanprover/lean4:v4.36.0"
+  }
+}

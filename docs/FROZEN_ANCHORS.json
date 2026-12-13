@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "seal_limits": {
+    "max_body_lines": 3,
+    "max_body_bytes": 240
+  },
+  "anchors": [
+    {
+      "id": "gaussian_entropy_decomposition_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:499-520"
+      },
+      "contract": {
+        "id": "paper.lemma_2_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/GaussianEntropy.lean",
+      "export": "SpaceTimeHWI.Paper.gaussian_entropy_decomposition",
+      "implementation": {
+        "module": "SpaceTimeHWI.Probability.GaussianEntropyIntegral",
+        "export": "SpaceTimeHWI.Probability.gaussian_entropy_decomposition_integral"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_2_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "3385e61ffb22e90ce0c6b13942ed156c43bb8f2e35a36234de1faa3f683f85d6",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "47b70e9c4dfadc8a9013684d926ffc3fcd8d31b9f65b565fe7771bebfd994d42",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "weighted_fields_convergence_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1483-1499"
+      },
+      "contract": {
+        "id": "paper.lemma_a_2",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/WeightedFields.lean",
+      "export": "SpaceTimeHWI.Paper.weighted_fields_convergence",
+      "implementation": {
+        "module": "SpaceTimeHWI.Analysis.WeightedActionConvergence",
+        "export": "SpaceTimeHWI.Analysis.weighted_fields_convergence"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_a_2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "9d31d736e7e1182f03435d01f8547df44bbb82ee2d1778d52cdcd8a47d7065f3",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "27d6c70f9905c2e91ece0fb5daf790fb79efbe98eed4d21f42336ace35d6b53f",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "modified_energy_integral_finite_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1645-1659"
+      },
+      "contract": {
+        "id": "paper.lemma_a_6",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/EnergyIntegrability.lean",
+      "export": "SpaceTimeHWI.Paper.modified_energy_integral_finite",
+      "implementation": {
+        "module": "SpaceTimeHWI.Probability.EnergyIntegrabilityLiteral",
+        "export": "SpaceTimeHWI.Probability.modified_energy_integral_finite_literal"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_a_6",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "3fc53e4639ab2ff3eace6487a1ea89d5e21ab43552a96cf10a48ac785a28f1f7",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "5cfb0c32782ad00686fe3f464db8394534b409e37602c4e441d50de331d03213",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "transport_stability_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1903-1931"
+      },
+      "contract": {
+        "id": "paper.lemma_a_8",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/TransportStability.lean",
+      "export": "SpaceTimeHWI.Paper.transport_stability",
+      "implementation": {
+        "module": "SpaceTimeHWI.Transport.TransportStabilityAssembly",
+        "export": "SpaceTimeHWI.Transport.transport_stability_from_original_laws"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_a_8",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "12bcec56775333868953ab2b4014b1ab4a9ee1f197e11232e9800b786286cf25",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "765f3f5d30fd3aa18d2a0972fbfcd32c9e4f89d345f0955c6750b2e4ed9b77f9",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "local_fields_convergence_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1512-1564"
+      },
+      "contract": {
+        "id": "paper.lemma_a_3",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/LocalFields.lean",
+      "export": "SpaceTimeHWI.Paper.local_fields_convergence",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.LocalFieldsAssembly",
+        "export": "SpaceTimeHWI.Kinetic.local_fields_from_original_gibbs_curve"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_a_3",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "beb50e716ba8e8453ef5211828061f2aa025df604a3e401c054d7521cf09054b",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "501f40067132b476f096104837d281ad45a109e5850a41176e1894390a328b51",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "local_renormalization_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1566-1600"
+      },
+      "contract": {
+        "id": "paper.lemma_a_4",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/LocalChain.lean",
+      "export": "SpaceTimeHWI.Paper.local_renormalization",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.LocalChainLiteral",
+        "export": "SpaceTimeHWI.Kinetic.local_chain_from_original_gibbs_curve"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_a_4",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "f9fc59c1a9679bddf8fa5b9369ca39aa88067f2b4dd5ae0d8977065f1a2a03c6",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "ad58c94387920988f914e7ab73ebbc7e9f732d19fdee22df00110030e68c5d24",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "entropy_chain_rule_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-11",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1477-1479,1502-1510,1600-1626"
+      },
+      "contract": {
+        "id": "paper.proposition_a_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/EntropyChain.lean",
+      "export": "SpaceTimeHWI.Paper.entropy_chain_rule",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.EntropyChainLiteral",
+        "export": "SpaceTimeHWI.Kinetic.entropy_chain_from_original_gibbs_curve"
+      },
+      "split_policy": {
+        "source_group": "paper.proposition_a_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "455a44401b7dacfd8cea1bb355b59ca867580778ac63b3efc259f90f5ba05e00",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "a72a215a2a99bc1f07afd453b0e4f525f6f6de80fbdb44dc2d2167ee4a3d9c09",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "superposition_controlled_paths_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-12",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1632-1641"
+      },
+      "contract": {
+        "id": "paper.lemma_a_5",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/Superposition.lean",
+      "export": "SpaceTimeHWI.Paper.superposition_controlled_paths",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.SuperpositionAssembly",
+        "export": "SpaceTimeHWI.Kinetic.superposition_from_original_gibbs_curve"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_a_5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "adc18f9846aa37506f56c1b1473d538daa9369c91c02e94d147d335b15ed99d0",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "1cdbb4b73627eded50b455d68b1e20368d61ca1e8a4c90cf33e67e20dbd22262",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "compact_recovery_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-12",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1784-1793"
+      },
+      "contract": {
+        "id": "paper.theorem_a_7",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/CompactRecovery.lean",
+      "export": "SpaceTimeHWI.Paper.compact_recovery",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.CompactRecoveryAssembly",
+        "export": "SpaceTimeHWI.Kinetic.compact_recovery_of_original_gibbs_curve"
+      },
+      "split_policy": {
+        "source_group": "paper.theorem_a_7",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "6e1b824b96b36f9bc8a0277370b996e477c5768fe29fbf5b70d47510e0496b90",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "630acbfb59999e98ebc3a764ae3636bb24c1a5badc314f44a46c005ea767d0f8",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "second_derivative_identity_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:611-630"
+      },
+      "contract": {
+        "id": "paper.proposition_3_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/ExactIdentity.lean",
+      "export": "SpaceTimeHWI.Paper.second_derivative_identity",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.ExactIdentity",
+        "export": "SpaceTimeHWI.Kinetic.second_derivative_identity"
+      },
+      "split_policy": {
+        "source_group": "paper.proposition_3_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "43887eae4d51c43d4c3e055b6da82cdf8ec3b090525b667bc36500313eae4f05",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "1994b3ea91662a4679851a3281a4f8bed76cca6e9b44726dbd96802225dda8ea",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "regular_comparison_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:858-860"
+      },
+      "contract": {
+        "id": "paper.lemma_4_2",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/RegularComparison.lean",
+      "export": "SpaceTimeHWI.Paper.regular_comparison",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.RegularComparison",
+        "export": "SpaceTimeHWI.Kinetic.exists_optimal_map_regular_comparison"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_4_2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "ee4bc64c6094c8865b091a9394700ea9f7651605b969bf7c80b65dfd96f84852",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "f4289f9799a75192736a12ae13ffd1cdd7f5f55a23866abb09ab332d9cc1f456",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "compact_comparison_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:918-920"
+      },
+      "contract": {
+        "id": "paper.lemma_4_3",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/CompactComparison.lean",
+      "export": "SpaceTimeHWI.Paper.compact_comparison",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.CompactComparison",
+        "export": "SpaceTimeHWI.Kinetic.exists_optimal_map_compact_comparison"
+      },
+      "split_policy": {
+        "source_group": "paper.lemma_4_3",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "52c03fbcda3ce13895d43d22dc63254d989c9e7de7b56987e1006bab713cfeb8",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "397787dca037f61d4aa23efe10b6af87b2016e1f96a354fc00418578f830602f",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "finite_action_comparison_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:845-850"
+      },
+      "contract": {
+        "id": "paper.theorem_4_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/WeakComparison.lean",
+      "export": "SpaceTimeHWI.Paper.finite_action_comparison",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.WeakComparison",
+        "export": "SpaceTimeHWI.Kinetic.finite_action_comparison"
+      },
+      "split_policy": {
+        "source_group": "paper.theorem_4_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "e1b58f0477adaad35ae076b18ab51a7aef577b1dfb4f76212087e8f047abdec8",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "e5824171d9f05109ade8454b076b25f25ff83943023c2036fb00b3aa7916ec51",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "space_time_hwi_comparator_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1040-1046"
+      },
+      "contract": {
+        "id": "paper.theorem_4_5",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/SpaceTimeHWIComparator.lean",
+      "export": "SpaceTimeHWI.Paper.space_time_hwi_comparator",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.SpaceTimeHWI",
+        "export": "SpaceTimeHWI.Kinetic.space_time_hwi_comparator"
+      },
+      "split_policy": {
+        "source_group": "paper.theorem_4_5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "7be1b4971f930e4b24cceacdad76a470a3e242c47d7a5dfa9af5828e3851dca0",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "4df293a37e99a8a4da7b13d1ae187158135debddcab3ae746ac28852937e7a23",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "langevin_semigroup_paths_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1094-1103"
+      },
+      "contract": {
+        "id": "paper.proposition_4_8",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/LangevinSemigroupPaths.lean",
+      "export": "SpaceTimeHWI.Paper.langevin_semigroup_paths_and_entropy_balance",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.LangevinEntropyBalance",
+        "export": "SpaceTimeHWI.Kinetic.langevin_semigroup_paths_and_entropy_balance"
+      },
+      "split_policy": {
+        "source_group": "paper.proposition_4_8",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "e6a30c849863b1e4f937021cf28aa13e1640d354e81e8e488f0be59c52fef307",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "212eca6bf8d5caffa0e9e42019d3212ce8128a8d603efbd56f44b4359ee69d50",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "space_time_hwi_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:252-259"
+      },
+      "contract": {
+        "id": "paper.theorem_1_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/SpaceTimeHWI.lean",
+      "export": "SpaceTimeHWI.Paper.space_time_hwi",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.SpaceTimeHWI",
+        "export": "SpaceTimeHWI.Kinetic.space_time_hwi"
+      },
+      "split_policy": {
+        "source_group": "paper.theorem_1_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "1159172a89aaeb0bb82c95bc3b684e5c0722ad2f2b0848facba134ceaa4bfcef",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "99d500139ec550bc6903958f2a366f2b45b2f3c71ceeb100410f33201704993a",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "kinetic_evi_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:297-305"
+      },
+      "contract": {
+        "id": "paper.theorem_1_2",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/KineticEVI.lean",
+      "export": "SpaceTimeHWI.Paper.kinetic_evi",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.KineticEVI",
+        "export": "SpaceTimeHWI.Kinetic.kinetic_evi"
+      },
+      "split_policy": {
+        "source_group": "paper.theorem_1_2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "e10c7906bcfa137beeb129e207ace4aa0a85cacbc1c52de87363a0117d083e0b",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "bd4206c847e600f98da4e77337cdab7d7a08b0bf805ad513e59ea7f5465a86d3",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "space_time_lsi_nonpositive_boundary_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1126-1137"
+      },
+      "contract": {
+        "id": "paper.corollary_5_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/SpaceTimeLSIBoundary.lean",
+      "export": "SpaceTimeHWI.Paper.space_time_lsi_nonpositive_boundary",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.SpaceTimeLSI",
+        "export": "SpaceTimeHWI.Kinetic.space_time_lsi_nonpositive_boundary"
+      },
+      "split_policy": {
+        "source_group": "paper.corollary_5_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "0fd9d3d7a459d9d649728276518a892329b52f92899795b127cb756df205b170",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "966c9d0fa6078247da0fee7588d67d02592030c60fae44d93d5f7116fff232c6",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "space_time_lsi_boundary_free_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1175-1181"
+      },
+      "contract": {
+        "id": "paper.theorem_5_2",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/SpaceTimeLSI.lean",
+      "export": "SpaceTimeHWI.Paper.space_time_lsi_boundary_free",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.SpaceTimeLSI",
+        "export": "SpaceTimeHWI.Kinetic.space_time_lsi_boundary_free"
+      },
+      "split_policy": {
+        "source_group": "paper.theorem_5_2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "65d7c8ef0133d4004a7a8f22df2f92873244e64471e76790af734b1674a15115",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "bfff8976dfe4fe13cc244566d9285526750a290be88cdd32d0f1bb9a0b8e1771",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "controlled_modified_entropy_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1288-1305"
+      },
+      "contract": {
+        "id": "paper.proposition_6_1",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/ModifiedEntropy.lean",
+      "export": "SpaceTimeHWI.Paper.controlled_modified_entropy_estimate",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.ModifiedEntropy",
+        "export": "SpaceTimeHWI.Kinetic.controlled_modified_entropy_estimate"
+      },
+      "split_policy": {
+        "source_group": "paper.proposition_6_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "258b1ba9659e61b7b039251321b853474361f420aca723ea3550f2623f572437",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "1059d621b9e544c89e1d5f45dcbb42f9bebb795fa033f5dfdc8b4eee2ae8b97c",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "langevin_entropy_drop_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1350-1359"
+      },
+      "contract": {
+        "id": "paper.proposition_6_2",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/EntropyDrop.lean",
+      "export": "SpaceTimeHWI.Paper.langevin_entropy_drop",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.EntropyDecay",
+        "export": "SpaceTimeHWI.Kinetic.langevin_entropy_drop"
+      },
+      "split_policy": {
+        "source_group": "paper.proposition_6_2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "3c19c4ca8784ff20ecfd62f80949c913b31f9cbc76a508db56a1eebd9241902c",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "be86d97c5d142bd7bbb52558e858745602508154b359424168ded85c9a745a4f",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "langevin_entropy_decay_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Repository author",
+        "approved_at": "2026-12-13",
+        "approval_ref": "docs/STATEMENTS.md",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "arXiv:2611.04831v2; TeX sha256:228e58b326c362b7a0e43a19d15e6c7c8c2b92824ae7921ad5cb8cddd823132e",
+        "range": "sources/arxiv-2611.04831v2.tex:1406-1416"
+      },
+      "contract": {
+        "id": "paper.corollary_6_3",
+        "version": "1"
+      },
+      "path": "SpaceTimeHWI/Frozen/EntropyDecay.lean",
+      "export": "SpaceTimeHWI.Paper.langevin_entropy_decay",
+      "implementation": {
+        "module": "SpaceTimeHWI.Kinetic.EntropyDecay",
+        "export": "SpaceTimeHWI.Kinetic.langevin_entropy_decay"
+      },
+      "split_policy": {
+        "source_group": "paper.corollary_6_3",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "docs/STATEMENTS.md"
+      },
+      "abi_sha256": "bc2ac6c3491d0e178709103dcc7139cae0364712958b3d9e6b4bd25c19b3adab",
+      "definition_closure": [],
+      "state": "SEALED",
+      "prefix_sha256": "bf0bfc41709d3376f2aad68e21543ae5b57e44f23940764e9f8ea8faf1f10884",
+      "suffix_sha256": "6c06d115f660248312eadebf9fccc645683b19f40ac57587bc71716c0a5f9e89",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    }
+  ]
+}
